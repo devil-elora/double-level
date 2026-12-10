@@ -78,6 +78,7 @@ window.SITE = {
     { artist: 'TIOT',              title: '다섯시간의 조각들',          album: 'Time for Us', credit: ['Lyrics', 'Composition'], cover: 'covers/tiot-time-for-us.webp', preview: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/6c/73/2b6c73ed-c765-738d-5896-f58eecdf714b/mzaf_12800240483291486193.plus.aac.p.m4a' },
     { artist: 'DAILY : DIRECTION', title: 'WHO I AM',                 album: 'WHICH WAY', credit: ['Lyrics', 'Composition', 'Arrangement'], cover: 'covers/daily-direction-who-i-am.jpg', preview: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/b0/80/56b080f8-7fd7-9dec-3456-bc2e4e4b0a49/mzaf_8507421747912344035.plus.aac.p.m4a' },
     { artist: "이은상", title: "꿈의 정원", album: "꿈의 정원", credit: ["Composition", "Arrangement"], cover: "covers/cover1795264116852.jpg", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/19/cb/5619cb39-e9ee-3201-cef8-6c740594ad94/mzaf_14981434469614212219.plus.aac.p.m4a" },
+    { artist: "남규리", title: "첫눈이 뭐길래", album: "첫눈이 뭐길래", credit: ["Lyrics", "Composition", "Arrangement"], cover: "covers/cover1796905966879.jpg", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/b4/fa/e9b4fa72-7bde-23f0-93e3-d7b0d4bf8537/mzaf_1633830220511288277.plus.aac.p.m4a" },
   ],
 
   /* ABOUT 문단 */
