@@ -53,7 +53,7 @@ window.SITE = {
     { name: 'WuNii',   ko: '',       role: 'Producer',                    photo: 'wunii.jpg', instagram: 'https://www.instagram.com/wuniigurii' },
     { name: 'SIZZ',    ko: 'Jin So Jung',  role: 'Producer',                    photo: 'jinsojung.jpg' },
     { name: 'July',    ko: '',       role: 'Topliner',                    photo: 'july.jpg' },
-    { name: 'Juflowernb', ko: 'Kim Ju Hwa', role: 'Producer',                photo: 'juflower.jpg?v=2' },
+    { name: "null", ko: "Kim Ju Hwa", role: "Producer", photo: "juflower.jpg?v=2" },
     { name: 'Saizy',   ko: 'Choi Jun Hwan', role: 'Producer',                photo: 'saizy.jpg' },
     { name: 'Earcandy', ko: '',          role: 'Producer',                photo: 'earcandy.jpg' },
     { name: 'JESE',     ko: '',          role: 'Producer',                photo: 'jese.jpg' },
